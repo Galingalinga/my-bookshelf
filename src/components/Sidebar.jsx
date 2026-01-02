@@ -64,7 +64,7 @@ const Sidebar = ({ styles, activeStyle, onStyleChange, books, onReset, theme, on
 
                 <div className="mascot-row" style={{ marginTop: '1rem' }}>
                     <img
-                        src="/assets/blue.png"
+                        src="./assets/blue.png"
                         alt="Blue mascot"
                         className="sidebar-partner"
                         onClick={onRecommend}
@@ -72,7 +72,7 @@ const Sidebar = ({ styles, activeStyle, onStyleChange, books, onReset, theme, on
                         title="點我推薦好書！"
                     />
                     <img
-                        src="/assets/orange.png"
+                        src="./assets/orange.png"
                         alt="Orange mascot"
                         className="sidebar-partner"
                         onClick={onRecommend}
